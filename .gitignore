@@ -1,0 +1,6 @@
+*.csv
+*.parquet
+*.arff
+__pycache__/
+.DS_Store
+.venv/
